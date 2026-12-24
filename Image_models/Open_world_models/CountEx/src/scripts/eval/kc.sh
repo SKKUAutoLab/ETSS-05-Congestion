@@ -1,0 +1,7 @@
+export HF_TOKEN=""
+export TOKENIZERS_PARALLELISM="false"
+export CUDA_VISIBLE_DEVICES="0"
+SIZE="tiny"
+DATA_SPLIT="ALL"
+MODEL="countex"
+python eval.py --ckpt_path "BBVisual/CountEX-KC" --train_data_path "BBVisual/CoCount-train" --val_data_path "BBVisual/CoCount-val" --test_data_path "BBVisual/CoCount-test" --weakly_supervised_data_path "BBVisual/CoCount-train" --backbone_size "${SIZE}" --output_dir "./kc_eval" --data_split "${DATA_SPLIT}" --model "${MODEL}"
