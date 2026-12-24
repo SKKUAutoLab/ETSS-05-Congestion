@@ -1,6 +1,3 @@
-export HF_TOKEN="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"
-export HF_ENDPOINT="https://alpha.hf-mirror.com"
-export HF_HUB_ENABLE_HF_TRANSFER="1"
 cd src
 bash scripts/eval/kc.sh
 bash scripts/eval/nc_food.sh
